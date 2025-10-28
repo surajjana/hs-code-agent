@@ -1,6 +1,6 @@
 ## Overview
 
-This module exposes a single HTTP entrypoint `process_user_prompt(request)` intended for Google Cloud Functions (HTTP-triggered). It accepts a JSON request containing a `prompt` string, forwards a system instruction and the user input to Google's Gemini LLM via the `google.genai` client, and returns the model's JSON output directly to the caller.
+This module exposes a single HTTP entrypoint `process_user_prompt(request)` intended for Google Cloud Functions (HTTP-triggered). It accepts a JSON request containing a `prompt` string, forwards a system instruction and the user input to Google's Gemini LLM via the `google.genai` client, and returns the model's JSON output directly to the caller!!
 
 Design goals:
 - Keep the module framework-agnostic: it does not import Flask/GCF types, so it can be unit-tested or run in multiple environments.
